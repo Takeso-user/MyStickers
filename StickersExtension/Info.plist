@@ -24,6 +24,10 @@
 	<dict>
 		<key>NSExtensionPointIdentifier</key>
 		<string>com.apple.message-payload-provider</string>
+		<key>NSExtensionPrincipalClass</key>
+		<string>StickerBrowserViewController</string>
 	</dict>
+	<key>NSStickerSharingLevel</key>
+	<string>OS</string>
 </dict>
 </plist>

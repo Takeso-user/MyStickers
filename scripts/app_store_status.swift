@@ -100,8 +100,10 @@ for (label, bid, defaultName) in [
 ] {
     let (status, json) = ascRequest(path: "/v1/bundleIds?filter[identifier]=\(bid)", token: token)
     let items = (json?["data"] as? [[String: Any]]) ?? []
-    if status == 200, let first = items.first, let attrs = first["attributes"] as? [String: Any] {
-        let id = first["id"] as? String ?? "?"
+    if status == 200,
+       let exact = items.first(where: { (($0["attributes"] as? [String: Any])?["identifier"] as? String) == bid }),
+       let attrs = exact["attributes"] as? [String: Any] {
+        let id = exact["id"] as? String ?? "?"
         let name = attrs["name"] as? String ?? ""
         print("  ✓ \(label): \(bid) (id: \(id), name: \"\(name)\")")
     } else if registerBundleIds {
