@@ -33,7 +33,8 @@
 
 Бесплатный Personal Team: подпись живёт 7 дней, потом Run ещё раз.
 Платный Apple Developer (Team `YX94DR995G`): TestFlight / App Store
-(категория не Stickers, а Entertainment — это цена обхода бага).
+(категория не Stickers, а Entertainment — это цена обхода бага;
+континентальный Китай / China mainland всегда исключать из Availability).
 
 ## Публикация и статус (Run and Debug / CLI)
 - `🚀 App Store: Live Status Dashboard` — `./scripts/status.sh`
