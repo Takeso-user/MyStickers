@@ -45,8 +45,13 @@
 - `📦 Publish: Archive Only (No Upload)` — `./scripts/publish_testflight.sh --archive-only`
 
 ## Добавить ещё стикеров
-PNG 618×618, < 500 КБ → перетащи в Xcode в
+PNG 618×618 (sRGB, `< 500 КБ`) → перетащи в Xcode в
 StickersExtension → Stickers.xcstickers → Sticker Pack.
-Готовые PNG лежат также в папке StickersPNG — их можно
-перетащить в любой свежий Sticker Pack App template,
-если захочешь чистый пак без приложения-галереи.
+Готовые PNG лежат также в папках:
+- `StickersPNG/` — оригиналы `618×618` sRGB (для iMessage и ручной отправки на Mac).
+- `StickersTelegram/` — `512×512` sRGB (`< 350 КБ`) с инструкцией для `@Stickers` (работают на Mac, Windows, iOS, Android, Web).
+
+## Использование везде (включая macOS)
+В приложении **Mini Elza** можно:
+- **тапнуть любой стикер** → скопировать PNG с прозрачностью, поделиться в любой мессенджер или сохранить в Фото;
+- нажать **«Сохранить все 16 в Фото»** → добавить нужные стикеры на iPhone как системные *Custom Stickers* (`Naklejki / Stickers → +`), которые синхронизируются через iCloud и работают даже на **macOS** и в других приложениях.
